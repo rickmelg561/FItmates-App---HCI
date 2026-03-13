@@ -34,4 +34,7 @@ Esplora il design completo e naviga tra le schermate dell'app direttamente dal p
 ---
 
 ## 📱 Screenshots
-*(Nota per Ricardo: puoi trascinare qui dentro 2 o 3 screenshot delle schermate finali dell'app presenti a pagina 22 della relazione)*
+<img width="362" height="760" alt="Home" src="https://github.com/user-attachments/assets/8264a533-b16f-4ed4-adaf-afb431b83a98" />
+<img width="358" height="760" alt="Statistiche" src="https://github.com/user-attachments/assets/0829017c-3a20-40c4-88f9-83d140215c73" />
+<img width="357" height="753" alt="CercaSintomi" src="https://github.com/user-attachments/assets/228b91fb-2a80-4af0-9a3a-5874caba5c4f" />
+<img width="347" height="757" alt="AggiungiPasto" src="https://github.com/user-attachments/assets/1fa00d6b-d40a-4328-8bd6-1dd4084256d1" />
